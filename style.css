@@ -1,0 +1,94 @@
+.first-container{
+    width: 1000px;
+    height: 700px;
+    /*найдя картинку в гугл нужно скопировать его url и вставить сюда*/
+    /*background-image: url('https://i0.wp.com/apptractor.ru/wp-content/uploads/2014/12/emoji.jpg?fit=740%2C518&ssl=1');*/
+    /*background-repeat: no-repeat;*/
+    /*background-position: 50% 50%;*/ /*первое это слева направо относительно div в котором он находится. второе это верх-вниз относительно элемента в котором оно находится*/
+    /*background-position: center;*/
+    border: 2px solid black;
+    /*background-color: pink;/*цвет за картинкой, чтобы увидеть нужно уменьшить картинку*/
+    /*background-size: cover;/*масштабирует img с сохранением пропорций так, чтобы его ширина или высота равнялась ширине или высоте блока*/
+    background-size: contain;
+/*многое из выше перечисленного можно описать в одном месте как в примере ниже*/
+/*background-color background-image background-repeat background-position*/
+    background: gray url('https://i0.wp.com/apptractor.ru/wp-content/uploads/2014/12/emoji.jpg?fit=740%2C518&ssl=1') no-repeat center;
+}
+.other-container{
+    width: 1000px;
+    height: 800px;
+    border: 2px solid gray;
+    background-size: contain;
+    /*фон сгенерирован на сайте*/
+    /*https: //www.magicpattern.design/tools/geometric-patterns*/
+    /*здесь ссылка на файл на компьюере ! не c сайта*/
+    background: pink url('img/other.png') no-repeat center;
+}
+body{
+    /*также можно генерить фоны здесь бесшовный*/
+        /*https: //bg.siteorigin.com/?color=%23D1F0FD&pattern=arab_tile&blend=5&intensity=10&noise=0&invert=0&2x=0*/
+    background: url('img/other2.png');
+}
+.magic-pattern, .bg-siteorigin{
+    font-weight: 900;
+    /*для того чтобы один элемент находился под другим*/
+    display: block;
+    font-size: 50px;
+    margin: 40px;
+    color: black;
+    text-decoration: none;
+}
+/*:visited - это псевдоссылка*/
+/*если ссылка была посещена то цвета меняются на этот*/
+.magic-pattern:visited,
+.bg-siteorigin:visited {
+    color: chartreuse;
+}
+/*:hover - это псевдоссылка*/
+/*если навести курсор на ссылку то цвета меняются на этот*/
+.magic-pattern:hover,
+.bg-siteorigin:hover {
+    color: coral;
+}
+/*:active - это псевдоссылка*/
+/*если нажать и держать на ссылку то цвета меняются на этот*/
+.magic-pattern:active,
+.bg-siteorigin:active {
+    color: navy;
+}
+button{
+    border: none;
+    background: black;
+    padding: 12px 16px;
+    margin: 50px auto;
+    display: block;
+    border-radius: 32px;
+}
+.button-a{
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 32px;
+}
+button:hover{
+    background-color: pink;
+    border: 2px solid black;
+}
+/* + этот селектор если отношения сестренские
+ > этот селектор если отношения дочерние
+ при наведении на родительский объект*/
+button:hover > .button-a{
+    color: black;
+}
+.filter-div{
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background: url(https://static.vecteezy.com/system/resources/thumbnails/007/530/608/small/background-pattern-leaf-seamless-black-illustration-textile-texture-design-free-vector.jpg);
+    /*это позволяет применять эффекты из filter не сразу а после указанного времени*/
+    transition: 0.6s;
+}
+.filter-div:hover{
+    /*filter это элемент который позволяет делать эффекты как photoshop*/
+    /*конкретно здесь это размытие*/
+    filter: blur(2px);
+}
